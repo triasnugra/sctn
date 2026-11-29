@@ -1,21 +1,21 @@
 {
- "updated": "2026-11-29T00:27:19+00:00",
+ "updated": "2026-11-29T08:38:05+00:00",
  "stats": {
-  "n": 7,
+  "n": 8,
   "status": "UNVERIFIABLE",
-  "wins": 4,
+  "wins": 5,
   "losses": 3,
-  "win_rate": 0.5714285714285714,
-  "avg_r": 0.8175714285714285,
-  "std_r": 2.004217744087275,
-  "total_r": 5.723,
-  "profit_factor": 2.7082052353520583,
-  "sqn": 1.079269298664394,
-  "ci_low": -0.6671738541703621,
-  "ci_high": 2.3023167113132192,
+  "win_rate": 0.625,
+  "avg_r": 1.4316125,
+  "std_r": 2.5415387096557414,
+  "total_r": 11.4529,
+  "profit_factor": 4.418469987762291,
+  "sqn": 1.5932126517459897,
+  "ci_low": -0.32958397112076887,
+  "ci_high": 3.192808971120769,
   "max_drawdown_r": 3.3503,
-  "weeks": 1.1391352513227513,
-  "best_r": 4.0328,
+  "weeks": 1.1810830026455026,
+  "best_r": 5.7299,
   "worst_r": -1.1429,
   "readiness": {
    "trades": false,
@@ -43,15 +43,22 @@
    "avg_r": 1.6641000000000001,
    "profit_factor": 6.824131595065185,
    "total_r": 6.6564000000000005
+  },
+  "fib_075": {
+   "n": 1,
+   "win_rate": 1.0,
+   "avg_r": 5.7299,
+   "profit_factor": null,
+   "total_r": 5.7299
   }
  },
  "by_symbol": {
   "AXS/USDT": {
-   "n": 1,
+   "n": 2,
    "win_rate": 1.0,
-   "avg_r": 1.274,
+   "avg_r": 3.50195,
    "profit_factor": null,
-   "total_r": 1.274
+   "total_r": 7.0039
   },
   "SOL/USDT": {
    "n": 2,
@@ -76,9 +83,9 @@
   }
  },
  "counts": {
-  "CLOSED": 7,
-  "OPEN": 1,
-  "WAITING": 0,
+  "CLOSED": 8,
+  "OPEN": 0,
+  "WAITING": 1,
   "CANCELLED": 17
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -532,12 +539,12 @@
    "tp1": 0.626,
    "tp2": 0.608,
    "score": 6.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": 5.0664,
+   "status": "CLOSED",
+   "outcome": "TP2",
+   "r": 5.7299,
    "fill_time": "2026-11-28 01:52:56+00:00",
-   "exit_time": null,
-   "reason": "TP1 tercapai, sisa berjalan"
+   "exit_time": "2026-11-29 08:00:00+00:00",
+   "reason": ""
   },
   {
    "signal_id": "ed25c61dc56b",
@@ -557,6 +564,25 @@
    "fill_time": null,
    "exit_time": null,
    "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "bc1c25c0a587",
+   "asof": "2026-11-29T08:37:39+00:00",
+   "symbol": "ICP/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 1.934,
+   "stop": 1.947538,
+   "tp1": 1.877,
+   "tp2": 1.869,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
   }
  ]
 }
