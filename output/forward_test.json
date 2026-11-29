@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:41:19+00:00",
+ "updated": "2026-11-29T23:58:51+00:00",
  "stats": {
   "n": 8,
   "status": "UNVERIFIABLE",
@@ -85,7 +85,7 @@
  "counts": {
   "CLOSED": 8,
   "OPEN": 0,
-  "WAITING": 0,
+  "WAITING": 2,
   "CANCELLED": 18
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -583,6 +583,44 @@
    "fill_time": null,
    "exit_time": null,
    "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "2024cd1312f1",
+   "asof": "2026-11-29T23:58:16+00:00",
+   "symbol": "BTC/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 60386.0,
+   "stop": 61118.82175250763,
+   "tp1": 58764.06,
+   "tp2": 58237.0,
+   "score": 10.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "3aa426842bae",
+   "asof": "2026-11-29T23:58:16+00:00",
+   "symbol": "ICP/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 1.934,
+   "stop": 1.947538,
+   "tp1": 1.88,
+   "tp2": 1.8732309999999999,
+   "score": 8.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
   }
  ]
 }
