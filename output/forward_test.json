@@ -1,18 +1,18 @@
 {
- "updated": "2026-11-30T07:56:03+00:00",
+ "updated": "2026-11-30T21:14:12+00:00",
  "stats": {
-  "n": 9,
+  "n": 10,
   "status": "UNVERIFIABLE",
-  "wins": 5,
+  "wins": 6,
   "losses": 4,
-  "win_rate": 0.5555555555555556,
-  "avg_r": 1.1455555555555554,
-  "std_r": 2.527538093734252,
-  "total_r": 10.309999999999999,
-  "profit_factor": 3.2945784741386985,
-  "sqn": 1.3596893653892446,
-  "ci_low": -0.5057693323508228,
-  "ci_high": 2.7968804434619337,
+  "win_rate": 0.6,
+  "avg_r": 1.2728599999999999,
+  "std_r": 2.4167509977010226,
+  "total_r": 12.728599999999998,
+  "profit_factor": 3.832858541796493,
+  "sqn": 1.6655157053212788,
+  "ci_low": -0.22505778728303882,
+  "ci_high": 2.7707777872830386,
   "max_drawdown_r": 3.3503,
   "weeks": 1.455421626984127,
   "best_r": 5.7299,
@@ -38,11 +38,11 @@
    "total_r": -0.9334
   },
   "deviation_reclaim": {
-   "n": 5,
-   "win_rate": 0.6,
-   "avg_r": 1.1027,
-   "profit_factor": 3.4120657975325925,
-   "total_r": 5.5135000000000005
+   "n": 6,
+   "win_rate": 0.6666666666666666,
+   "avg_r": 1.3220166666666666,
+   "profit_factor": 4.470163618864293,
+   "total_r": 7.9321
   },
   "fib_075": {
    "n": 1,
@@ -68,11 +68,11 @@
    "total_r": 6.0817
   },
   "BTC/USDT": {
-   "n": 2,
-   "win_rate": 0.5,
-   "avg_r": 0.28735,
-   "profit_factor": 1.5028436433633738,
-   "total_r": 0.5747
+   "n": 3,
+   "win_rate": 0.6666666666666666,
+   "avg_r": 0.9977666666666667,
+   "profit_factor": 3.6190392860267746,
+   "total_r": 2.9933
   },
   "TRUMP/USDT": {
    "n": 2,
@@ -90,8 +90,8 @@
   }
  },
  "counts": {
-  "CLOSED": 9,
-  "OPEN": 1,
+  "CLOSED": 10,
+  "OPEN": 0,
   "WAITING": 0,
   "CANCELLED": 18
  },
@@ -592,25 +592,6 @@
    "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
-   "signal_id": "2024cd1312f1",
-   "asof": "2026-11-29T23:58:16+00:00",
-   "symbol": "BTC/USDT",
-   "direction": "SHORT",
-   "trigger": "deviation_reclaim",
-   "tf": "1h",
-   "entry": 60386.0,
-   "stop": 61118.82175250763,
-   "tp1": 58764.06,
-   "tp2": 58237.0,
-   "score": 10.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": 0.9293,
-   "fill_time": "2026-11-30 01:15:00+00:00",
-   "exit_time": null,
-   "reason": ""
-  },
-  {
    "signal_id": "3aa426842bae",
    "asof": "2026-11-29T23:58:16+00:00",
    "symbol": "ICP/USDT",
@@ -627,6 +608,25 @@
    "r": -1.1429,
    "fill_time": "2026-11-30 01:15:00+00:00",
    "exit_time": "2026-11-30 05:00:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "2024cd1312f1",
+   "asof": "2026-11-29T23:58:16+00:00",
+   "symbol": "BTC/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 60386.0,
+   "stop": 61118.82175250763,
+   "tp1": 58764.06,
+   "tp2": 58237.0,
+   "score": 10.0,
+   "status": "CLOSED",
+   "outcome": "TP2",
+   "r": 2.4186,
+   "fill_time": "2026-11-30 01:15:00+00:00",
+   "exit_time": "2026-11-30 19:15:00+00:00",
    "reason": ""
   }
  ]
