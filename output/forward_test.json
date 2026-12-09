@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-08T20:16:03+00:00",
+ "updated": "2026-12-09T05:33:26+00:00",
  "stats": {
-  "n": 12,
+  "n": 13,
   "status": "UNVERIFIABLE",
   "wins": 8,
-  "losses": 4,
-  "win_rate": 0.6666666666666666,
-  "avg_r": 1.4577416666666665,
-  "std_r": 2.228423208319907,
-  "total_r": 17.4929,
-  "profit_factor": 4.893194160064097,
-  "sqn": 2.266071024166371,
-  "ci_low": 0.19689254225859676,
-  "ci_high": 2.7185907910747362,
+  "losses": 5,
+  "win_rate": 0.6153846153846154,
+  "avg_r": 1.2629461538461537,
+  "std_r": 2.2461826037432875,
+  "total_r": 16.4183,
+  "profit_factor": 3.948794856137074,
+  "sqn": 2.027269336096579,
+  "ci_low": 0.0419073814131381,
+  "ci_high": 2.4839849262791693,
   "max_drawdown_r": 3.3503,
-  "weeks": 1.662101521164021,
+  "weeks": 2.7190410052910052,
   "best_r": 5.7299,
   "worst_r": -1.1429,
   "readiness": {
@@ -38,11 +38,11 @@
    "total_r": -0.9334
   },
   "deviation_reclaim": {
-   "n": 8,
-   "win_rate": 0.75,
-   "avg_r": 1.58705,
-   "profit_factor": 6.554466707498469,
-   "total_r": 12.6964
+   "n": 9,
+   "win_rate": 0.6666666666666666,
+   "avg_r": 1.291311111111111,
+   "profit_factor": 4.458457326508749,
+   "total_r": 11.6218
   },
   "fib_075": {
    "n": 1,
@@ -89,18 +89,18 @@
    "total_r": -1.1429
   },
   "DOGE/USDT": {
-   "n": 1,
-   "win_rate": 1.0,
-   "avg_r": 2.4435,
-   "profit_factor": null,
-   "total_r": 2.4435
+   "n": 2,
+   "win_rate": 0.5,
+   "avg_r": 0.6844499999999999,
+   "profit_factor": 2.2738693467336684,
+   "total_r": 1.3688999999999998
   }
  },
  "counts": {
-  "CLOSED": 12,
+  "CLOSED": 13,
   "OPEN": 1,
-  "WAITING": 2,
-  "CANCELLED": 25
+  "WAITING": 0,
+  "CANCELLED": 26
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -821,7 +821,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.0459,
+   "r": 0.4723,
    "fill_time": "2026-12-08 20:15:33+00:00",
    "exit_time": null,
    "reason": ""
@@ -838,11 +838,11 @@
    "tp1": 0.04937,
    "tp2": 0.05081,
    "score": 6.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.0746,
+   "fill_time": "2026-12-09 01:15:00+00:00",
+   "exit_time": "2026-12-09 03:15:00+00:00",
    "reason": ""
   },
   {
@@ -857,12 +857,12 @@
    "tp1": 0.746,
    "tp2": 0.719,
    "score": 10.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   }
  ]
 }
