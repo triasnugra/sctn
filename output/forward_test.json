@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-10T09:24:34+00:00",
+ "updated": "2026-12-11T03:16:32+00:00",
  "stats": {
-  "n": 15,
+  "n": 16,
   "status": "UNVERIFIABLE",
   "wins": 8,
-  "losses": 7,
-  "win_rate": 0.5333333333333333,
-  "avg_r": 0.9545733333333332,
-  "std_r": 2.233122602822804,
-  "total_r": 14.318599999999998,
-  "profit_factor": 2.867440495598305,
-  "sqn": 1.655550222840612,
-  "ci_low": -0.17554262903421847,
-  "ci_high": 2.0846892957008847,
-  "max_drawdown_r": 3.3503,
+  "losses": 8,
+  "win_rate": 0.5,
+  "avg_r": 0.8289,
+  "std_r": 2.2151933044319176,
+  "total_r": 13.2624,
+  "profit_factor": 2.520272361497988,
+  "sqn": 1.4967542531690161,
+  "ci_low": -0.2565447191716397,
+  "ci_high": 1.9143447191716396,
+  "max_drawdown_r": 4.230500000000001,
   "weeks": 2.8639781746031745,
   "best_r": 5.7299,
   "worst_r": -1.1429,
@@ -38,11 +38,11 @@
    "total_r": -0.9334
   },
   "deviation_reclaim": {
-   "n": 10,
-   "win_rate": 0.6,
-   "avg_r": 1.0568,
-   "profit_factor": 3.3940917946626796,
-   "total_r": 10.568
+   "n": 11,
+   "win_rate": 0.5454545454545454,
+   "avg_r": 0.8647090909090909,
+   "profit_factor": 2.7387759578824222,
+   "total_r": 9.5118
   },
   "fib_075": {
    "n": 2,
@@ -82,11 +82,11 @@
    "total_r": -2.2074
   },
   "ICP/USDT": {
-   "n": 1,
+   "n": 2,
    "win_rate": 0.0,
-   "avg_r": -1.1429,
+   "avg_r": -1.09955,
    "profit_factor": 0.0,
-   "total_r": -1.1429
+   "total_r": -2.1991
   },
   "DOGE/USDT": {
    "n": 3,
@@ -104,10 +104,10 @@
   }
  },
  "counts": {
-  "CLOSED": 15,
-  "OPEN": 2,
-  "WAITING": 3,
-  "CANCELLED": 26
+  "CLOSED": 16,
+  "OPEN": 1,
+  "WAITING": 1,
+  "CANCELLED": 29
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -872,25 +872,6 @@
    "reason": ""
   },
   {
-   "signal_id": "8be534a574a3",
-   "asof": "2026-12-09T20:36:31+00:00",
-   "symbol": "XRP/USDT",
-   "direction": "SHORT",
-   "trigger": "deviation_reclaim",
-   "tf": "1h",
-   "entry": 0.8162,
-   "stop": 0.8219134,
-   "tp1": 0.7924,
-   "tp2": 0.7638,
-   "score": 8.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": 3.0426,
-   "fill_time": "2026-12-09 21:00:00+00:00",
-   "exit_time": null,
-   "reason": ""
-  },
-  {
    "signal_id": "748e6f2288f0",
    "asof": "2026-12-09T20:36:31+00:00",
    "symbol": "DOGE/USDT",
@@ -910,6 +891,25 @@
    "reason": ""
   },
   {
+   "signal_id": "8be534a574a3",
+   "asof": "2026-12-09T20:36:31+00:00",
+   "symbol": "XRP/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.8162,
+   "stop": 0.8219134,
+   "tp1": 0.7924,
+   "tp2": 0.7638,
+   "score": 8.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": 5.206,
+   "fill_time": "2026-12-09 21:00:00+00:00",
+   "exit_time": null,
+   "reason": "TP1 tercapai, sisa berjalan"
+  },
+  {
    "signal_id": "df1099f71017",
    "asof": "2026-12-09T20:36:31+00:00",
    "symbol": "ICP/USDT",
@@ -921,11 +921,11 @@
    "tp1": 1.535,
    "tp2": 1.511713009328703,
    "score": 8.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": 0.1549,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.0562,
    "fill_time": "2026-12-10 04:00:00+00:00",
-   "exit_time": null,
+   "exit_time": "2026-12-10 13:30:00+00:00",
    "reason": ""
   },
   {
@@ -940,12 +940,31 @@
    "tp1": 0.8063,
    "tp2": 0.7966,
    "score": 8.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "6e356ef725c2",
+   "asof": "2026-12-10T09:24:09+00:00",
+   "symbol": "BTC/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 48766.96,
+   "stop": 49108.32872,
+   "tp1": 48266.67,
+   "tp2": 47505.4,
+   "score": 6.0,
+   "status": "CANCELLED",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "5a270cf7b2a4",
@@ -959,24 +978,24 @@
    "tp1": 0.04795,
    "tp2": 0.0473836,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
-   "signal_id": "6e356ef725c2",
-   "asof": "2026-12-10T09:24:09+00:00",
-   "symbol": "BTC/USDT",
+   "signal_id": "047c6fd8a0a8",
+   "asof": "2026-12-11T03:16:06+00:00",
+   "symbol": "AXS/USDT",
    "direction": "SHORT",
    "trigger": "deviation_reclaim",
    "tf": "1h",
-   "entry": 48766.96,
-   "stop": 49108.32872,
-   "tp1": 48266.67,
-   "tp2": 47505.4,
+   "entry": 0.513,
+   "stop": 0.5173028327028002,
+   "tp1": 0.506,
+   "tp2": 0.5000915018915995,
    "score": 6.0,
    "status": "WAITING",
    "outcome": "",
