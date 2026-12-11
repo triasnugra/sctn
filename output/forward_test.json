@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-11T03:16:32+00:00",
+ "updated": "2026-12-11T20:42:32+00:00",
  "stats": {
-  "n": 16,
+  "n": 18,
   "status": "UNVERIFIABLE",
-  "wins": 8,
+  "wins": 10,
   "losses": 8,
-  "win_rate": 0.5,
-  "avg_r": 0.8289,
-  "std_r": 2.2151933044319176,
-  "total_r": 13.2624,
-  "profit_factor": 2.520272361497988,
-  "sqn": 1.4967542531690161,
-  "ci_low": -0.2565447191716397,
-  "ci_high": 1.9143447191716396,
+  "win_rate": 0.5555555555555556,
+  "avg_r": 1.1858,
+  "std_r": 2.423195533612103,
+  "total_r": 21.3444,
+  "profit_factor": 3.4467141235943464,
+  "sqn": 2.076152442921835,
+  "ci_low": 0.06634077728072563,
+  "ci_high": 2.3052592227192745,
   "max_drawdown_r": 4.230500000000001,
-  "weeks": 2.8639781746031745,
-  "best_r": 5.7299,
+  "weeks": 3.046476521164021,
+  "best_r": 6.0251,
   "worst_r": -1.1429,
   "readiness": {
    "trades": false,
    "weeks": false,
-   "ci_lower_positive": false,
+   "ci_lower_positive": true,
    "profit_factor": true
   },
   "targets": {
@@ -38,11 +38,11 @@
    "total_r": -0.9334
   },
   "deviation_reclaim": {
-   "n": 11,
-   "win_rate": 0.5454545454545454,
-   "avg_r": 0.8647090909090909,
-   "profit_factor": 2.7387759578824222,
-   "total_r": 9.5118
+   "n": 13,
+   "win_rate": 0.6153846153846154,
+   "avg_r": 1.3533692307692307,
+   "profit_factor": 4.2161816320561565,
+   "total_r": 17.593799999999998
   },
   "fib_075": {
    "n": 2,
@@ -54,11 +54,11 @@
  },
  "by_symbol": {
   "AXS/USDT": {
-   "n": 3,
+   "n": 4,
    "win_rate": 1.0,
-   "avg_r": 3.108233333333333,
+   "avg_r": 2.8454,
    "profit_factor": null,
-   "total_r": 9.3247
+   "total_r": 11.3816
   },
   "SOL/USDT": {
    "n": 2,
@@ -96,17 +96,17 @@
    "total_r": 0.3150999999999997
   },
   "XRP/USDT": {
-   "n": 1,
-   "win_rate": 0.0,
-   "avg_r": -1.0459,
-   "profit_factor": 0.0,
-   "total_r": -1.0459
+   "n": 2,
+   "win_rate": 0.5,
+   "avg_r": 2.4896000000000003,
+   "profit_factor": 5.760684577875514,
+   "total_r": 4.9792000000000005
   }
  },
  "counts": {
-  "CLOSED": 16,
-  "OPEN": 1,
-  "WAITING": 1,
+  "CLOSED": 18,
+  "OPEN": 0,
+  "WAITING": 0,
   "CANCELLED": 29
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -891,25 +891,6 @@
    "reason": ""
   },
   {
-   "signal_id": "8be534a574a3",
-   "asof": "2026-12-09T20:36:31+00:00",
-   "symbol": "XRP/USDT",
-   "direction": "SHORT",
-   "trigger": "deviation_reclaim",
-   "tf": "1h",
-   "entry": 0.8162,
-   "stop": 0.8219134,
-   "tp1": 0.7924,
-   "tp2": 0.7638,
-   "score": 8.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": 5.206,
-   "fill_time": "2026-12-09 21:00:00+00:00",
-   "exit_time": null,
-   "reason": "TP1 tercapai, sisa berjalan"
-  },
-  {
    "signal_id": "df1099f71017",
    "asof": "2026-12-09T20:36:31+00:00",
    "symbol": "ICP/USDT",
@@ -926,6 +907,25 @@
    "r": -1.0562,
    "fill_time": "2026-12-10 04:00:00+00:00",
    "exit_time": "2026-12-10 13:30:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "8be534a574a3",
+   "asof": "2026-12-09T20:36:31+00:00",
+   "symbol": "XRP/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.8162,
+   "stop": 0.8219134,
+   "tp1": 0.7924,
+   "tp2": 0.7638,
+   "score": 8.0,
+   "status": "CLOSED",
+   "outcome": "TP2",
+   "r": 6.0251,
+   "fill_time": "2026-12-09 21:00:00+00:00",
+   "exit_time": "2026-12-11 14:30:00+00:00",
    "reason": ""
   },
   {
@@ -997,11 +997,11 @@
    "tp1": 0.506,
    "tp2": 0.5000915018915995,
    "score": 6.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "TP2",
+   "r": 2.0569,
+   "fill_time": "2026-12-11 04:00:00+00:00",
+   "exit_time": "2026-12-11 07:45:00+00:00",
    "reason": ""
   }
  ]
