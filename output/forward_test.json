@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:59:04+00:00",
+ "updated": "2026-12-13T02:44:35+00:00",
  "stats": {
   "n": 18,
   "status": "UNVERIFIABLE",
@@ -105,7 +105,7 @@
  },
  "counts": {
   "CLOSED": 18,
-  "OPEN": 0,
+  "OPEN": 1,
   "WAITING": 0,
   "CANCELLED": 29
  },
@@ -1002,6 +1002,25 @@
    "r": 2.0569,
    "fill_time": "2026-12-11 04:00:00+00:00",
    "exit_time": "2026-12-11 07:45:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "d280e131dd21",
+   "asof": "2026-12-13T02:44:14+00:00",
+   "symbol": "AXS/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 0.512,
+   "stop": 0.515584,
+   "tp1": 0.502,
+   "tp2": 0.5,
+   "score": 8.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1429,
+   "fill_time": "2026-12-13 02:44:14+00:00",
+   "exit_time": null,
    "reason": ""
   }
  ]
