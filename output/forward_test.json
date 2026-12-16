@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:15:10+00:00",
+ "updated": "2026-12-16T21:39:09+00:00",
  "stats": {
   "n": 24,
   "status": "UNVERIFIABLE",
@@ -106,8 +106,8 @@
  "counts": {
   "CLOSED": 24,
   "OPEN": 0,
-  "WAITING": 3,
-  "CANCELLED": 32
+  "WAITING": 2,
+  "CANCELLED": 35
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -1187,12 +1187,12 @@
    "tp1": 43411.0,
    "tp2": 43252.49122697868,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "c91066d35fc3",
@@ -1206,12 +1206,12 @@
    "tp1": 0.04321,
    "tp2": 0.04305215,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "7d3c2f0e8f2a",
@@ -1225,6 +1225,44 @@
    "tp1": 1.375,
    "tp2": 1.3525123503093706,
    "score": 7.0,
+   "status": "CANCELLED",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "5128147e153f",
+   "asof": "2026-12-16T21:38:37+00:00",
+   "symbol": "ETH/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 1366.64,
+   "stop": 1376.20648,
+   "tp1": 1304.55,
+   "tp2": 1299.76676,
+   "score": 8.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "d906eed09e45",
+   "asof": "2026-12-16T21:38:37+00:00",
+   "symbol": "TRUMP/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 0.784,
+   "stop": 0.7894880000000001,
+   "tp1": 0.768,
+   "tp2": 0.7484999999999999,
+   "score": 6.0,
    "status": "WAITING",
    "outcome": "",
    "r": null,
