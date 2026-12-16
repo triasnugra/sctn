@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-15T04:56:49+00:00",
+ "updated": "2026-12-16T01:01:19+00:00",
  "stats": {
-  "n": 20,
+  "n": 22,
   "status": "UNVERIFIABLE",
   "wins": 10,
-  "losses": 10,
-  "win_rate": 0.5,
-  "avg_r": 0.9529299999999999,
-  "std_r": 2.4015676978743867,
-  "total_r": 19.0586,
-  "profit_factor": 2.731104954811753,
-  "sqn": 1.774521084444005,
-  "ci_low": -0.09960345050290209,
-  "ci_high": 2.005463450502902,
-  "max_drawdown_r": 4.230500000000001,
-  "weeks": 3.5013690476190478,
+  "losses": 12,
+  "win_rate": 0.45454545454545453,
+  "avg_r": 0.7633045454545453,
+  "std_r": 2.3653645406106762,
+  "total_r": 16.792699999999996,
+  "profit_factor": 2.2649487021106705,
+  "sqn": 1.5135999580937909,
+  "ci_low": -0.2251183869661516,
+  "ci_high": 1.7517274778752423,
+  "max_drawdown_r": 4.551700000000004,
+  "weeks": 3.62786044973545,
   "best_r": 6.0251,
   "worst_r": -1.1429,
   "readiness": {
@@ -31,18 +31,18 @@
  },
  "by_trigger": {
   "breakout_retest": {
-   "n": 4,
-   "win_rate": 0.25,
-   "avg_r": -0.519075,
-   "profit_factor": 0.38026445392949887,
-   "total_r": -2.0763
+   "n": 5,
+   "win_rate": 0.2,
+   "avg_r": -0.63986,
+   "profit_factor": 0.2848009299622203,
+   "total_r": -3.1993
   },
   "deviation_reclaim": {
-   "n": 14,
-   "win_rate": 0.5714285714285714,
-   "avg_r": 1.1750642857142855,
-   "profit_factor": 3.4875478203015136,
-   "total_r": 16.450899999999997
+   "n": 15,
+   "win_rate": 0.5333333333333333,
+   "avg_r": 1.020533333333333,
+   "profit_factor": 2.9736468889404604,
+   "total_r": 15.307999999999996
   },
   "fib_075": {
    "n": 2,
@@ -75,11 +75,11 @@
    "total_r": 2.9933
   },
   "TRUMP/USDT": {
-   "n": 3,
+   "n": 4,
    "win_rate": 0.0,
-   "avg_r": -1.1167666666666667,
+   "avg_r": -1.118325,
    "profit_factor": 0.0,
-   "total_r": -3.3503
+   "total_r": -4.4733
   },
   "ICP/USDT": {
    "n": 2,
@@ -96,18 +96,18 @@
    "total_r": 0.3150999999999997
   },
   "XRP/USDT": {
-   "n": 2,
-   "win_rate": 0.5,
-   "avg_r": 2.4896000000000003,
-   "profit_factor": 5.760684577875514,
-   "total_r": 4.9792000000000005
+   "n": 3,
+   "win_rate": 0.3333333333333333,
+   "avg_r": 1.2787666666666668,
+   "profit_factor": 2.7526955409356724,
+   "total_r": 3.8363000000000005
   }
  },
  "counts": {
-  "CLOSED": 20,
-  "OPEN": 2,
+  "CLOSED": 22,
+  "OPEN": 1,
   "WAITING": 1,
-  "CANCELLED": 31
+  "CANCELLED": 32
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -1081,25 +1081,6 @@
    "reason": ""
   },
   {
-   "signal_id": "a4ebcd1ef7e3",
-   "asof": "2026-12-15T04:56:27+00:00",
-   "symbol": "TRUMP/USDT",
-   "direction": "SHORT",
-   "trigger": "breakout_retest",
-   "tf": "15m",
-   "entry": 0.718,
-   "stop": 0.7238395871281514,
-   "tp1": 0.7092406193077727,
-   "tp2": 0.7004812386155456,
-   "score": 9.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": -0.123,
-   "fill_time": "2026-12-15 04:56:27+00:00",
-   "exit_time": null,
-   "reason": ""
-  },
-  {
    "signal_id": "f2de013ba87d",
    "asof": "2026-12-15T04:56:27+00:00",
    "symbol": "XRP/USDT",
@@ -1111,11 +1092,11 @@
    "tp1": 0.7318342,
    "tp2": 0.7240684000000001,
    "score": 8.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": -0.1429,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1429,
    "fill_time": "2026-12-15 04:56:27+00:00",
-   "exit_time": null,
+   "exit_time": "2026-12-15 10:00:00+00:00",
    "reason": ""
   },
   {
@@ -1130,6 +1111,63 @@
    "tp1": 1.368,
    "tp2": 1.3630965000000002,
    "score": 6.0,
+   "status": "CANCELLED",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "a4ebcd1ef7e3",
+   "asof": "2026-12-15T04:56:27+00:00",
+   "symbol": "TRUMP/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "15m",
+   "entry": 0.718,
+   "stop": 0.7238395871281514,
+   "tp1": 0.7092406193077727,
+   "tp2": 0.7004812386155456,
+   "score": 9.0,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.123,
+   "fill_time": "2026-12-15 04:56:27+00:00",
+   "exit_time": "2026-12-15 05:45:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "92ca8811e372",
+   "asof": "2026-12-16T01:00:57+00:00",
+   "symbol": "XRP/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 0.7385,
+   "stop": 0.74420775,
+   "tp1": 0.7299383750000001,
+   "tp2": 0.7213767500000003,
+   "score": 8.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1294,
+   "fill_time": "2026-12-16 01:00:57+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "920adec361b6",
+   "asof": "2026-12-16T01:00:57+00:00",
+   "symbol": "BTC/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 45055.0,
+   "stop": 45370.385,
+   "tp1": 44127.26,
+   "tp2": 43969.567500000005,
+   "score": 7.0,
    "status": "WAITING",
    "outcome": "",
    "r": null,
