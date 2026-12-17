@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:13:50+00:00",
+ "updated": "2026-12-17T09:37:29+00:00",
  "stats": {
   "n": 26,
   "status": "UNVERIFIABLE",
@@ -113,7 +113,7 @@
  "counts": {
   "CLOSED": 26,
   "OPEN": 1,
-  "WAITING": 0,
+  "WAITING": 2,
   "CANCELLED": 35
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -1291,8 +1291,46 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.1137,
+   "r": 0.0499,
    "fill_time": "2026-12-17 02:13:28+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "6b61eedb24b8",
+   "asof": "2026-12-17T09:37:04+00:00",
+   "symbol": "BTC/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 45055.0,
+   "stop": 45458.00064047013,
+   "tp1": 44450.49903929481,
+   "tp2": 43845.99807858962,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "6404eaa122d3",
+   "asof": "2026-12-17T09:37:04+00:00",
+   "symbol": "AXS/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 0.522,
+   "stop": 0.5256540000000001,
+   "tp1": 0.513,
+   "tp2": 0.4965,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
    "exit_time": null,
    "reason": ""
   }
