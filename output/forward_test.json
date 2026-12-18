@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:06:56+00:00",
+ "updated": "2026-12-18T01:23:48+00:00",
  "stats": {
   "n": 30,
   "status": "UNVERIFIABLE",
@@ -113,7 +113,7 @@
  "counts": {
   "CLOSED": 30,
   "OPEN": 0,
-  "WAITING": 1,
+  "WAITING": 2,
   "CANCELLED": 35
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -1364,6 +1364,25 @@
    "stop": 58.81232074072101,
    "tp1": 54.62,
    "tp2": 54.363839629639486,
+   "score": 7.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "cb716069b4f0",
+   "asof": "2026-12-18T01:23:37+00:00",
+   "symbol": "ETH/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 1490.31,
+   "stop": 1501.5871969115722,
+   "tp1": 1430.45,
+   "tp2": 1366.64,
    "score": 7.0,
    "status": "WAITING",
    "outcome": "",
