@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:48:18+00:00",
+ "updated": "2026-12-20T07:55:24+00:00",
  "stats": {
   "n": 32,
   "status": "UNVERIFIABLE",
@@ -1443,7 +1443,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 0.8291,
+   "r": 1.783,
    "fill_time": "2026-12-19 21:00:00+00:00",
    "exit_time": null,
    "reason": ""
