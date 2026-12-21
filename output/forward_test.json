@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-20T23:22:23+00:00",
+ "updated": "2026-12-21T05:16:32+00:00",
  "stats": {
-  "n": 33,
+  "n": 34,
   "status": "UNVERIFIABLE",
   "wins": 11,
-  "losses": 22,
-  "win_rate": 0.3333333333333333,
-  "avg_r": 0.2587484848484848,
-  "std_r": 2.163383068269639,
-  "total_r": 8.538699999999999,
-  "profit_factor": 1.3481176767965037,
-  "sqn": 0.6870705899061127,
-  "ci_low": -0.4793809559304185,
-  "ci_high": 0.9968779256273881,
-  "max_drawdown_r": 12.805700000000009,
-  "weeks": 4.287301587301587,
+  "losses": 23,
+  "win_rate": 0.3235294117647059,
+  "avg_r": 0.21752352941176467,
+  "std_r": 2.143871301409053,
+  "total_r": 7.395799999999999,
+  "profit_factor": 1.2880982895162265,
+  "sqn": 0.5916256424363415,
+  "ci_low": -0.5031114246300274,
+  "ci_high": 0.9381584834535568,
+  "max_drawdown_r": 13.94860000000001,
+  "weeks": 4.45182208994709,
   "best_r": 6.0251,
   "worst_r": -1.1429,
   "readiness": {
@@ -31,11 +31,11 @@
  },
  "by_trigger": {
   "breakout_retest": {
-   "n": 7,
-   "win_rate": 0.14285714285714285,
-   "avg_r": -0.7835857142857143,
-   "profit_factor": 0.18848663283573258,
-   "total_r": -5.4851
+   "n": 8,
+   "win_rate": 0.125,
+   "avg_r": -0.8285,
+   "profit_factor": 0.16122500632751202,
+   "total_r": -6.628
   },
   "deviation_reclaim": {
    "n": 23,
@@ -89,11 +89,11 @@
    "total_r": -2.1991
   },
   "DOGE/USDT": {
-   "n": 3,
-   "win_rate": 0.3333333333333333,
-   "avg_r": 0.10503333333333324,
-   "profit_factor": 1.1480454801728996,
-   "total_r": 0.3150999999999997
+   "n": 4,
+   "win_rate": 0.25,
+   "avg_r": -0.20695000000000008,
+   "profit_factor": 0.7469507535230642,
+   "total_r": -0.8278000000000003
   },
   "XRP/USDT": {
    "n": 6,
@@ -111,10 +111,10 @@
   }
  },
  "counts": {
-  "CLOSED": 33,
+  "CLOSED": 34,
   "OPEN": 0,
-  "WAITING": 3,
-  "CANCELLED": 37
+  "WAITING": 1,
+  "CANCELLED": 38
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -1479,12 +1479,12 @@
    "tp1": 0.7677,
    "tp2": 0.7393,
    "score": 9.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "cae797e656a2",
@@ -1498,11 +1498,11 @@
    "tp1": 0.04799,
    "tp2": 0.0451,
    "score": 6.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1429,
+   "fill_time": "2026-12-20 23:30:00+00:00",
+   "exit_time": "2026-12-20 23:45:00+00:00",
    "reason": ""
   }
  ]
