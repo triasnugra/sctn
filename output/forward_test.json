@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:21:22+00:00",
+ "updated": "2026-12-22T19:09:27+00:00",
  "stats": {
   "n": 34,
   "status": "UNVERIFIABLE",
@@ -112,7 +112,7 @@
  },
  "counts": {
   "CLOSED": 34,
-  "OPEN": 0,
+  "OPEN": 1,
   "WAITING": 0,
   "CANCELLED": 40
  },
@@ -1523,6 +1523,25 @@
    "fill_time": null,
    "exit_time": null,
    "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "7c3782b779d5",
+   "asof": "2026-12-22T19:09:04+00:00",
+   "symbol": "XRP/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.7423,
+   "stop": 0.7481682944381151,
+   "tp1": 0.7304,
+   "tp2": 0.7246951166856547,
+   "score": 8.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1265,
+   "fill_time": "2026-12-22 19:09:04+00:00",
+   "exit_time": null,
+   "reason": ""
   }
  ]
 }
