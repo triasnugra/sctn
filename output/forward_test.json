@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T19:09:27+00:00",
+ "updated": "2026-12-23T00:21:20+00:00",
  "stats": {
-  "n": 34,
+  "n": 35,
   "status": "UNVERIFIABLE",
   "wins": 11,
-  "losses": 23,
-  "win_rate": 0.3235294117647059,
-  "avg_r": 0.21752352941176467,
-  "std_r": 2.143871301409053,
-  "total_r": 7.395799999999999,
-  "profit_factor": 1.2880982895162265,
-  "sqn": 0.5916256424363415,
-  "ci_low": -0.5031114246300274,
-  "ci_high": 0.9381584834535568,
-  "max_drawdown_r": 13.94860000000001,
-  "weeks": 4.45182208994709,
+  "losses": 24,
+  "win_rate": 0.3142857142857143,
+  "avg_r": 0.1791228571428571,
+  "std_r": 2.1242913352714226,
+  "total_r": 6.2692999999999985,
+  "profit_factor": 1.2339500552288267,
+  "sqn": 0.49885112095441375,
+  "ci_low": -0.5246558560898681,
+  "ci_high": 0.8829015703755824,
+  "max_drawdown_r": 15.07510000000001,
+  "weeks": 4.712445436507936,
   "best_r": 6.0251,
   "worst_r": -1.1429,
   "readiness": {
@@ -38,11 +38,11 @@
    "total_r": -6.628
   },
   "deviation_reclaim": {
-   "n": 23,
-   "win_rate": 0.391304347826087,
-   "avg_r": 0.4513173913043477,
-   "profit_factor": 1.6618949543127135,
-   "total_r": 10.380299999999998
+   "n": 24,
+   "win_rate": 0.375,
+   "avg_r": 0.385575,
+   "profit_factor": 1.5505199533588745,
+   "total_r": 9.2538
   },
   "fib_075": {
    "n": 3,
@@ -96,11 +96,11 @@
    "total_r": -0.8278000000000003
   },
   "XRP/USDT": {
-   "n": 6,
-   "win_rate": 0.16666666666666666,
-   "avg_r": 0.08725000000000009,
-   "profit_factor": 1.0951541369783335,
-   "total_r": 0.5235000000000005
+   "n": 7,
+   "win_rate": 0.14285714285714285,
+   "avg_r": -0.08614285714285708,
+   "profit_factor": 0.9090237021167454,
+   "total_r": -0.6029999999999995
   },
   "ETH/USDT": {
    "n": 2,
@@ -111,9 +111,9 @@
   }
  },
  "counts": {
-  "CLOSED": 34,
-  "OPEN": 1,
-  "WAITING": 0,
+  "CLOSED": 35,
+  "OPEN": 0,
+  "WAITING": 1,
   "CANCELLED": 40
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -1536,10 +1536,29 @@
    "tp1": 0.7304,
    "tp2": 0.7246951166856547,
    "score": 8.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": -0.1265,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1265,
    "fill_time": "2026-12-22 19:09:04+00:00",
+   "exit_time": "2026-12-22 20:00:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "7cb59c7a3c3a",
+   "asof": "2026-12-23T00:20:46+00:00",
+   "symbol": "ICP/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 1.496,
+   "stop": 1.5260732507173533,
+   "tp1": 1.41,
+   "tp2": 1.3949633746413233,
+   "score": 7.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
    "exit_time": null,
    "reason": ""
   }
