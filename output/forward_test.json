@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:05:16+00:00",
+ "updated": "2026-12-23T14:50:36+00:00",
  "stats": {
   "n": 35,
   "status": "UNVERIFIABLE",
@@ -113,8 +113,8 @@
  "counts": {
   "CLOSED": 35,
   "OPEN": 0,
-  "WAITING": 1,
-  "CANCELLED": 40
+  "WAITING": 2,
+  "CANCELLED": 41
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -1555,6 +1555,44 @@
    "tp1": 1.41,
    "tp2": 1.3949633746413233,
    "score": 7.0,
+   "status": "CANCELLED",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "a21233de3ef9",
+   "asof": "2026-12-23T14:50:14+00:00",
+   "symbol": "DOGE/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "15m",
+   "entry": 0.04888,
+   "stop": 0.04922216,
+   "tp1": 0.04843,
+   "tp2": 0.04696,
+   "score": 7.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "ffff7ad62c70",
+   "asof": "2026-12-23T14:50:14+00:00",
+   "symbol": "AXS/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.528,
+   "stop": 0.5316960000000001,
+   "tp1": 0.514,
+   "tp2": 0.499,
+   "score": 6.0,
    "status": "WAITING",
    "outcome": "",
    "r": null,
