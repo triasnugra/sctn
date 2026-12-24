@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:34:36+00:00",
+ "updated": "2026-12-24T01:21:10+00:00",
  "stats": {
   "n": 35,
   "status": "UNVERIFIABLE",
@@ -112,7 +112,7 @@
  },
  "counts": {
   "CLOSED": 35,
-  "OPEN": 1,
+  "OPEN": 2,
   "WAITING": 1,
   "CANCELLED": 42
  },
@@ -1595,7 +1595,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 0.6688,
+   "r": 0.1277,
    "fill_time": "2026-12-23 18:30:00+00:00",
    "exit_time": null,
    "reason": ""
@@ -1612,6 +1612,25 @@
    "tp1": 57.95,
    "tp2": 56.29,
    "score": 6.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": 0.6462,
+   "fill_time": "2026-12-23 20:45:00+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "9cd8205b29b6",
+   "asof": "2026-12-24T01:20:36+00:00",
+   "symbol": "SOL/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 59.52,
+   "stop": 59.936640000000004,
+   "tp1": 57.95,
+   "tp2": 56.29,
+   "score": 7.0,
    "status": "WAITING",
    "outcome": "",
    "r": null,
