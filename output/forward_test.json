@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:38:07+00:00",
+ "updated": "2026-12-25T22:44:55+00:00",
  "stats": {
   "n": 38,
   "status": "UNVERIFIABLE",
@@ -112,8 +112,8 @@
  },
  "counts": {
   "CLOSED": 38,
-  "OPEN": 0,
-  "WAITING": 0,
+  "OPEN": 1,
+  "WAITING": 1,
   "CANCELLED": 42
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -1636,6 +1636,44 @@
    "r": -1.1429,
    "fill_time": "2026-12-24 05:15:00+00:00",
    "exit_time": "2026-12-24 08:00:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "0ddfde76be8b",
+   "asof": "2026-12-25T22:44:22+00:00",
+   "symbol": "ETH/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 1589.96,
+   "stop": 1607.28494,
+   "tp1": 1542.78,
+   "tp2": 1502.525,
+   "score": 6.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.0918,
+   "fill_time": "2026-12-25 22:44:22+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "ece0e555dd16",
+   "asof": "2026-12-25T22:44:22+00:00",
+   "symbol": "TRUMP/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 0.773,
+   "stop": 0.7784110000000001,
+   "tp1": 0.7595000000000001,
+   "tp2": 0.753,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
    "reason": ""
   }
  ]
