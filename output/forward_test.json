@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-25T22:44:55+00:00",
+ "updated": "2026-12-26T02:54:24+00:00",
  "stats": {
-  "n": 38,
+  "n": 39,
   "status": "UNVERIFIABLE",
   "wins": 11,
-  "losses": 27,
-  "win_rate": 0.2894736842105263,
-  "avg_r": 0.07562631578947364,
-  "std_r": 2.067629403471418,
-  "total_r": 2.8737999999999984,
-  "profit_factor": 1.0951806869781506,
-  "sqn": 0.2254717016806196,
-  "ci_low": -0.5817846934081795,
-  "ci_high": 0.7330373249871268,
-  "max_drawdown_r": 18.470600000000008,
-  "weeks": 4.892161044973545,
+  "losses": 28,
+  "win_rate": 0.28205128205128205,
+  "avg_r": 0.04438205128205124,
+  "std_r": 2.049551391077903,
+  "total_r": 1.7308999999999983,
+  "profit_factor": 1.0552367883584377,
+  "sqn": 0.13523243312062433,
+  "ci_low": -0.5988720742665762,
+  "ci_high": 0.6876361768306786,
+  "max_drawdown_r": 19.61350000000001,
+  "weeks": 5.162375992063492,
   "best_r": 6.0251,
   "worst_r": -1.1429,
   "readiness": {
@@ -38,11 +38,11 @@
    "total_r": -6.628
   },
   "deviation_reclaim": {
-   "n": 27,
-   "win_rate": 0.3333333333333333,
-   "avg_r": 0.2169740740740741,
-   "profit_factor": 1.289947388478918,
-   "total_r": 5.858300000000001
+   "n": 28,
+   "win_rate": 0.32142857142857145,
+   "avg_r": 0.1684071428571429,
+   "profit_factor": 1.2208866570480987,
+   "total_r": 4.715400000000001
   },
   "fib_075": {
    "n": 3,
@@ -75,11 +75,11 @@
    "total_r": 3.7666000000000013
   },
   "TRUMP/USDT": {
-   "n": 5,
+   "n": 6,
    "win_rate": 0.0,
-   "avg_r": -1.12324,
+   "avg_r": -1.1265166666666666,
    "profit_factor": 0.0,
-   "total_r": -5.6162
+   "total_r": -6.7591
   },
   "ICP/USDT": {
    "n": 2,
@@ -111,9 +111,9 @@
   }
  },
  "counts": {
-  "CLOSED": 38,
+  "CLOSED": 39,
   "OPEN": 1,
-  "WAITING": 1,
+  "WAITING": 0,
   "CANCELLED": 42
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -1652,7 +1652,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.0918,
+   "r": 0.2465,
    "fill_time": "2026-12-25 22:44:22+00:00",
    "exit_time": null,
    "reason": ""
@@ -1669,11 +1669,11 @@
    "tp1": 0.7595000000000001,
    "tp2": 0.753,
    "score": 6.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1429,
+   "fill_time": "2026-12-25 23:00:00+00:00",
+   "exit_time": "2026-12-26 00:30:00+00:00",
    "reason": ""
   }
  ]
