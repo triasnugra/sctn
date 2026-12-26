@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:54:24+00:00",
+ "updated": "2026-12-26T09:43:05+00:00",
  "stats": {
   "n": 39,
   "status": "UNVERIFIABLE",
@@ -1639,25 +1639,6 @@
    "reason": ""
   },
   {
-   "signal_id": "0ddfde76be8b",
-   "asof": "2026-12-25T22:44:22+00:00",
-   "symbol": "ETH/USDT",
-   "direction": "SHORT",
-   "trigger": "deviation_reclaim",
-   "tf": "15m",
-   "entry": 1589.96,
-   "stop": 1607.28494,
-   "tp1": 1542.78,
-   "tp2": 1502.525,
-   "score": 6.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": 0.2465,
-   "fill_time": "2026-12-25 22:44:22+00:00",
-   "exit_time": null,
-   "reason": ""
-  },
-  {
    "signal_id": "ece0e555dd16",
    "asof": "2026-12-25T22:44:22+00:00",
    "symbol": "TRUMP/USDT",
@@ -1674,6 +1655,25 @@
    "r": -1.1429,
    "fill_time": "2026-12-25 23:00:00+00:00",
    "exit_time": "2026-12-26 00:30:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "0ddfde76be8b",
+   "asof": "2026-12-25T22:44:22+00:00",
+   "symbol": "ETH/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 1589.96,
+   "stop": 1607.28494,
+   "tp1": 1542.78,
+   "tp2": 1502.525,
+   "score": 6.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": 1.1469,
+   "fill_time": "2026-12-25 22:44:22+00:00",
+   "exit_time": null,
    "reason": ""
   }
  ]
