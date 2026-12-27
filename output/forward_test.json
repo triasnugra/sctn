@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:34:50+00:00",
+ "updated": "2026-12-27T07:01:15+00:00",
  "stats": {
   "n": 39,
   "status": "UNVERIFIABLE",
@@ -1671,7 +1671,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 0.3717,
+   "r": 0.3359,
    "fill_time": "2026-12-25 22:44:22+00:00",
    "exit_time": null,
    "reason": ""
@@ -1690,7 +1690,7 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 0.3668,
+   "r": -0.7755,
    "fill_time": "2026-12-26 16:14:16+00:00",
    "exit_time": null,
    "reason": ""
@@ -1709,7 +1709,7 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.0774,
+   "r": -0.8005,
    "fill_time": "2026-12-27 00:34:27+00:00",
    "exit_time": null,
    "reason": ""
