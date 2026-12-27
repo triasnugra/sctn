@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:46:24+00:00",
+ "updated": "2026-12-27T00:34:50+00:00",
  "stats": {
   "n": 39,
   "status": "UNVERIFIABLE",
@@ -112,7 +112,7 @@
  },
  "counts": {
   "CLOSED": 39,
-  "OPEN": 2,
+  "OPEN": 3,
   "WAITING": 0,
   "CANCELLED": 42
  },
@@ -1671,7 +1671,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 0.4571,
+   "r": 0.3717,
    "fill_time": "2026-12-25 22:44:22+00:00",
    "exit_time": null,
    "reason": ""
@@ -1692,6 +1692,25 @@
    "outcome": "",
    "r": 0.3668,
    "fill_time": "2026-12-26 16:14:16+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "49335d3c4380",
+   "asof": "2026-12-27T00:34:27+00:00",
+   "symbol": "TRUMP/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.749,
+   "stop": 0.758680000363374,
+   "tp1": 0.723,
+   "tp2": 0.718159999818313,
+   "score": 7.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.0774,
+   "fill_time": "2026-12-27 00:34:27+00:00",
    "exit_time": null,
    "reason": ""
   }
