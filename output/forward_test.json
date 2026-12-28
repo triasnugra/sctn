@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-28T05:59:12+00:00",
+ "updated": "2026-12-28T16:17:23+00:00",
  "stats": {
-  "n": 43,
+  "n": 44,
   "status": "UNVERIFIABLE",
-  "wins": 12,
+  "wins": 13,
   "losses": 31,
-  "win_rate": 0.27906976744186046,
-  "avg_r": 0.011555813953488396,
-  "std_r": 1.997286366703622,
-  "total_r": 0.496900000000001,
-  "profit_factor": 1.0143497006748894,
-  "sqn": 0.037939747079601384,
-  "ci_low": -0.585427484362037,
-  "ci_high": 0.6085391122690137,
+  "win_rate": 0.29545454545454547,
+  "avg_r": 0.060240909090909116,
+  "std_r": 2.000168074951445,
+  "total_r": 2.650600000000001,
+  "profit_factor": 1.0765452135416818,
+  "sqn": 0.1997797035024722,
+  "ci_low": -0.5307709892560156,
+  "ci_high": 0.6512528074378338,
   "max_drawdown_r": 22.905400000000007,
-  "weeks": 5.4295023148148145,
+  "weeks": 5.453771494708994,
   "best_r": 6.0251,
   "worst_r": -1.1429,
   "readiness": {
@@ -31,11 +31,11 @@
  },
  "by_trigger": {
   "breakout_retest": {
-   "n": 8,
-   "win_rate": 0.125,
-   "avg_r": -0.8285,
-   "profit_factor": 0.16122500632751202,
-   "total_r": -6.628
+   "n": 9,
+   "win_rate": 0.2222222222222222,
+   "avg_r": -0.4971444444444444,
+   "profit_factor": 0.43377625917489243,
+   "total_r": -4.4742999999999995
   },
   "deviation_reclaim": {
    "n": 32,
@@ -82,11 +82,11 @@
    "total_r": -6.901299999999999
   },
   "ICP/USDT": {
-   "n": 2,
-   "win_rate": 0.0,
-   "avg_r": -1.09955,
-   "profit_factor": 0.0,
-   "total_r": -2.1991
+   "n": 3,
+   "win_rate": 0.3333333333333333,
+   "avg_r": -0.015133333333333296,
+   "profit_factor": 0.9793551907598563,
+   "total_r": -0.045399999999999885
   },
   "DOGE/USDT": {
    "n": 4,
@@ -111,10 +111,10 @@
   }
  },
  "counts": {
-  "CLOSED": 43,
-  "OPEN": 1,
-  "WAITING": 1,
-  "CANCELLED": 43
+  "CLOSED": 44,
+  "OPEN": 0,
+  "WAITING": 0,
+  "CANCELLED": 44
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -1764,12 +1764,12 @@
    "tp1": 1.389,
    "tp2": 1.377453,
    "score": 7.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": 1.3192,
+   "status": "CLOSED",
+   "outcome": "TP2",
+   "r": 2.1537,
    "fill_time": "2026-12-28 00:15:00+00:00",
-   "exit_time": null,
-   "reason": "TP1 tercapai, sisa berjalan"
+   "exit_time": "2026-12-28 07:00:00+00:00",
+   "reason": ""
   },
   {
    "signal_id": "b865d14ed5f5",
@@ -1783,12 +1783,12 @@
    "tp1": 0.723,
    "tp2": 0.7199101030401476,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   }
  ]
 }
