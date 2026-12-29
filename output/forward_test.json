@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:07:09+00:00",
+ "updated": "2026-12-29T23:26:15+00:00",
  "stats": {
   "n": 44,
   "status": "UNVERIFIABLE",
@@ -112,8 +112,8 @@
  },
  "counts": {
   "CLOSED": 44,
-  "OPEN": 1,
-  "WAITING": 1,
+  "OPEN": 3,
+  "WAITING": 0,
   "CANCELLED": 45
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -1804,7 +1804,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 2.2604,
+   "r": 2.4004,
    "fill_time": "2026-12-29 00:57:42+00:00",
    "exit_time": null,
    "reason": ""
@@ -1840,10 +1840,29 @@
    "tp1": 1.352,
    "tp2": 1.3413049157504346,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "OPEN",
    "outcome": "",
-   "r": null,
-   "fill_time": null,
+   "r": 0.0274,
+   "fill_time": "2026-12-29 17:15:00+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "aef79a27fae5",
+   "asof": "2026-12-29T23:25:43+00:00",
+   "symbol": "ICP/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "15m",
+   "entry": 1.412,
+   "stop": 1.425118,
+   "tp1": 1.392,
+   "tp2": 1.352,
+   "score": 6.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1076,
+   "fill_time": "2026-12-29 23:25:43+00:00",
    "exit_time": null,
    "reason": ""
   }
