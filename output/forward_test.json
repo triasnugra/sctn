@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:58:05+00:00",
+ "updated": "2026-12-29T08:07:38+00:00",
  "stats": {
   "n": 44,
   "status": "UNVERIFIABLE",
@@ -113,7 +113,7 @@
  "counts": {
   "CLOSED": 44,
   "OPEN": 1,
-  "WAITING": 0,
+  "WAITING": 1,
   "CANCELLED": 44
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -1804,8 +1804,27 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.1429,
+   "r": 1.3458,
    "fill_time": "2026-12-29 00:57:42+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "2ec52455064f",
+   "asof": "2026-12-29T08:07:13+00:00",
+   "symbol": "TRUMP/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.773,
+   "stop": 0.7794086352042461,
+   "tp1": 0.756,
+   "tp2": 0.717,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
    "exit_time": null,
    "reason": ""
   }
