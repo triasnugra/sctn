@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:17:23+00:00",
+ "updated": "2026-12-29T00:58:05+00:00",
  "stats": {
   "n": 44,
   "status": "UNVERIFIABLE",
@@ -112,7 +112,7 @@
  },
  "counts": {
   "CLOSED": 44,
-  "OPEN": 0,
+  "OPEN": 1,
   "WAITING": 0,
   "CANCELLED": 44
  },
@@ -1789,6 +1789,25 @@
    "fill_time": null,
    "exit_time": null,
    "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "37da7ce4fb21",
+   "asof": "2026-12-29T00:57:42+00:00",
+   "symbol": "BTC/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 49024.35,
+   "stop": 49367.520449999996,
+   "tp1": 47676.34,
+   "tp2": 47504.754774999994,
+   "score": 6.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1429,
+   "fill_time": "2026-12-29 00:57:42+00:00",
+   "exit_time": null,
+   "reason": ""
   }
  ]
 }
