@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-31T09:15:20+00:00",
+ "updated": "2026-12-31T17:49:09+00:00",
  "stats": {
-  "n": 52,
+  "n": 53,
   "status": "UNVERIFIABLE",
-  "wins": 14,
+  "wins": 15,
   "losses": 38,
-  "win_rate": 0.2692307692307692,
-  "avg_r": -0.0837480769230769,
-  "std_r": 1.8853365035358691,
-  "total_r": -4.354899999999999,
-  "profit_factor": 0.8974369240262177,
-  "sqn": -0.32032264267025723,
-  "ci_low": -0.5961883758694246,
-  "ci_high": 0.4286922220232708,
+  "win_rate": 0.2830188679245283,
+  "avg_r": 0.014094339622641524,
+  "std_r": 1.998377947757313,
+  "total_r": 0.7470000000000008,
+  "profit_factor": 1.0175927386971957,
+  "sqn": 0.05134581343074937,
+  "ci_low": -0.5239223712750324,
+  "ci_high": 0.5521110505203154,
   "max_drawdown_r": 25.699300000000008,
-  "weeks": 5.86437003968254,
+  "weeks": 5.939201388888889,
   "best_r": 6.0251,
   "worst_r": -1.1429,
   "readiness": {
@@ -38,11 +38,11 @@
    "total_r": -9.0106
   },
   "deviation_reclaim": {
-   "n": 36,
-   "win_rate": 0.3055555555555556,
-   "avg_r": 0.028116666666666693,
-   "profit_factor": 1.0362328178694158,
-   "total_r": 1.0122000000000009
+   "n": 37,
+   "win_rate": 0.32432432432432434,
+   "avg_r": 0.16524594594594597,
+   "profit_factor": 1.2188609679266895,
+   "total_r": 6.1141000000000005
   },
   "fib_075": {
    "n": 3,
@@ -75,11 +75,11 @@
    "total_r": 2.6237000000000013
   },
   "TRUMP/USDT": {
-   "n": 9,
-   "win_rate": 0.1111111111111111,
-   "avg_r": -0.766811111111111,
-   "profit_factor": 0.22969684793285117,
-   "total_r": -6.901299999999999
+   "n": 10,
+   "win_rate": 0.2,
+   "avg_r": -0.17993999999999993,
+   "profit_factor": 0.7991561746584517,
+   "total_r": -1.7993999999999994
   },
   "ICP/USDT": {
    "n": 5,
@@ -111,9 +111,9 @@
   }
  },
  "counts": {
-  "CLOSED": 52,
+  "CLOSED": 53,
   "OPEN": 0,
-  "WAITING": 1,
+  "WAITING": 0,
   "CANCELLED": 46
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -1992,11 +1992,11 @@
    "tp1": 0.7455,
    "tp2": 0.721,
    "score": 7.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "TP2",
+   "r": 5.1019,
+   "fill_time": "2026-12-31 12:45:00+00:00",
+   "exit_time": "2026-12-31 15:15:00+00:00",
    "reason": ""
   }
  ]
